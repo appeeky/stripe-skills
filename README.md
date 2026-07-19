@@ -2,7 +2,7 @@
 
 AI agent skills that make your assistant a **full Stripe expert**. Covers revenue analytics, growth & forecasting, customer intelligence, finance & tax, fraud, engineering/integration, and advanced products (Connect, usage-based billing). Built for founders, finance, and engineering teams using **Cursor**, **Claude Code**, or any [Agent Skills](https://agentskills.io)-compatible assistant.
 
-
+<img width="2364" height="1576" alt="image" src="https://github.com/user-attachments/assets/62ea783c-ea25-4242-8772-9284e7cb25d0" />
 
 Powered by the [Stripe MCP server](https://docs.stripe.com/mcp) — your agent reads live subscription, invoice, and payment data directly from your Stripe account.
 
@@ -25,7 +25,7 @@ Authenticate via OAuth when prompted.
 **Install skills**
 
 ```bash
-git clone https://github.com/eronred/stripe-skills.git
+git clone https://github.com/appeeky/stripe-skills.git
 cp -r stripe-skills/skills/* ~/.cursor/skills/
 # or project-level: .cursor/skills/
 ```
@@ -210,7 +210,7 @@ Agent:
 ### Claude Code
 
 ```bash
-npx skills add eronred/stripe-skills
+npx skills add appeeky/stripe-skills
 ```
 
 
