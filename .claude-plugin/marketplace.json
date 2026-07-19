@@ -1,0 +1,6 @@
+{
+  "name": "stripe-skills",
+  "description": "Stripe billing expert skills — MRR, churn, dunning, Radar, webhooks",
+  "version": "1.0.0",
+  "skills": "./skills"
+}
